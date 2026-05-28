@@ -1,0 +1,6 @@
+@echo off
+echo Installing dependencies...
+pip install pygame numpy
+echo Starting Rage Game...
+python main.py
+pause
