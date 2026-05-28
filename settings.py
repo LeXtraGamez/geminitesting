@@ -1,0 +1,25 @@
+import pygame
+
+# Screen settings
+WIDTH = 1920
+HEIGHT = 1080
+FPS = 60
+
+# Colors
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+YELLOW = (255, 255, 0)
+PURPLE = (255, 0, 255)
+CYAN = (0, 255, 255)
+
+# Game settings
+TILE_SIZE = 40
+GRAVITY = 0.8
+PLAYER_SPEED = 5
+JUMP_FORCE = -16
+WALL_SLIDE_SPEED = 2
+WALL_JUMP_X = 10
+WALL_JUMP_Y = -14
